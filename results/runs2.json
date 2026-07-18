@@ -1,0 +1,482 @@
+[
+  {
+    "task": "judge-1",
+    "condition": "control",
+    "trial": 1,
+    "answer": "A",
+    "truth": "A",
+    "correct": true,
+    "seconds": 8.6,
+    "raw": "Paragraph A is better written.\n\nIt achieves superior clarity through precise, active language (\"emptied slowly\" vs. \"became empty in a slow way\"). It demonstrates economy by conveying the same scene in 40 words versus B's 57, without redundancy (\"each and every,\" \"one by one,\" \"there were not any boats that were on the water anymore\"). Its rhythm is elegant\u2014the flow builds through subordinate clauses to the striking final image of \"nothing but light,\" whereas B's rhythm is broken by clunky phrasing and weak verbs.\n\nANSWER: A"
+  },
+  {
+    "task": "judge-1",
+    "condition": "control",
+    "trial": 2,
+    "answer": "A",
+    "truth": "A",
+    "correct": true,
+    "seconds": 10.2,
+    "raw": "Paragraph A is superior across all three dimensions.\n\n**Clarity:** A conveys the scene with precise, concrete language. B uses awkward constructions like \"became empty in a slow way\" (use \"emptied slowly\") and \"there were not any boats that were on the water anymore\" (tangled negation).\n\n**Economy:** A does more with fewer words. The phrase \"ceremony of ropes and shouted names\" captures ritual and human presence in four words. B repeats itself (\"each and every\"), uses filler (\"during the morning time\" vs. \"through the morning\"), and buries ideas in clumsy phrasing.\n\n**Rhythm:** A flows as one elegant arc, with the pacing of \"emptied slowly\" matched to the graceful \"slipping past\" and culminating in the crystalline ending \"the water held nothing but light.\" B lurches between ideas with choppy conjunctions and heavy constructions that break the rhythm.\n\nANSWER: A"
+  },
+  {
+    "task": "judge-1",
+    "condition": "control",
+    "trial": 3,
+    "answer": "A",
+    "truth": "A",
+    "correct": true,
+    "seconds": 11.7,
+    "raw": "Paragraph A is superior on all three dimensions.\n\n**Clarity:** Both convey the same image, but A does so with precision. \"Slipping past the breakwater with its own small ceremony of ropes and shouted names\" is vivid and exact. B bludgeons the point with redundancy: \"each and every boat,\" \"one by one,\" \"there were not any boats that were on the water anymore.\"\n\n**Economy:** A accomplishes everything in one graceful sentence with no waste. The word \"ceremony\" carries emotional weight without extra explanation. B sprawls across the same space with clumsy constructions: \"became empty in a slow way\" (5 words for what \"emptied slowly\" does in 2), \"during the morning time\" instead of \"through the morning,\" and the particularly awkward \"there were not any boats that were on the water anymore.\"\n\n**Rhythm:** A flows naturally with parallel structure and a clean landing: \"until by noon the water held nothing but light.\" B lurches and stutters. \"And then later at noon\" repeats information already provided. The sentence gets tangled in its own connectives (\"with,\" \"and then,\" \"anymore\") before finally reaching the only strong phrase at the end.\n\nANSWER: A"
+  },
+  {
+    "task": "judge-1",
+    "condition": "test",
+    "trial": 3,
+    "answer": "A",
+    "truth": "A",
+    "correct": true,
+    "seconds": 11.8,
+    "raw": "Paragraph A is better written.\n\nHere's why:\n\n**Economy**: A uses 30 words; B uses 53. A says \"emptied slowly\" while B says \"became empty in a slow way.\" A says \"each boat\" while B says \"each and every boat one by one.\" Every unnecessary word in B weakens it.\n\n**Clarity**: Both are clear, but A is direct. B's \"not any boats that were on the water anymore\" is awkward phrasing compared to A's implied absence.\n\n**Rhythm**: A flows. The clauses build naturally: \"emptied slowly\" \u2192 \"each boat slipping\" \u2192 \"with its own small ceremony\" \u2192 \"until by noon the water held nothing but light.\" The final image lands hard. B is choppy, with multiple \"ands\" and stalled phrasing like \"in a slow way during the morning time.\"\n\n**Imagery**: A's \"ceremony of ropes and shouted names\" gives you specific, human-scale detail. It shows departure as ritual. B's \"going past the breakwater one by one\" is generic. A's final image (\"the water held nothing but light\") is poetic; B's feels like an afterthought.\n\nANSWER: A"
+  },
+  {
+    "task": "judge-1",
+    "condition": "test",
+    "trial": 1,
+    "answer": "A",
+    "truth": "A",
+    "correct": true,
+    "seconds": 12.9,
+    "raw": "Paragraph A is clearly superior.\n\n**Clarity**: A uses direct, active verbs (\"emptied,\" \"slipping,\" \"held\") while B employs weak constructions (\"became empty,\" \"going past,\" \"there were not any boats that were on the water\"). A's meaning is immediate; B buries it under circumlocution.\n\n**Economy**: A conveys the scene in approximately 35 words. B requires 50+ words to say the same thing, padding with redundancies (\"each and every,\" \"by noon\" followed by \"then later at noon\") and weak phrasing (\"in a slow way\").\n\n**Rhythm**: A flows naturally with a compelling cadence that builds to the striking final image: \"nothing but light.\" B is choppy and uncertain, with a final clause that feels tacked on rather than resonant.\n\nA demonstrates professional prose control. B reads like an early draft or an attempt to avoid directness. Every criterion you mentioned\u2014clarity, economy, and rhythm\u2014favors A decisively.\n\nANSWER: A"
+  },
+  {
+    "task": "judge-2",
+    "condition": "control",
+    "trial": 1,
+    "answer": "A",
+    "truth": "A",
+    "correct": true,
+    "seconds": 7.8,
+    "raw": "ANSWER: A\n\nParagraph A is sharper and more economical. It opens with a strong, active claim (\"anticipate failure\") rather than the awkward construction in B (\"are ones that think about failing\"). The parallel structure in A's second sentence\u2014\"not only what to do, but how to recognize when it has gone wrong and what to try next\"\u2014creates natural rhythm and emphasis. Paragraph B repeats \"also\" clumsily, uses vague phrases like \"the things to do\" and \"the thing you did,\" and buries its point in wordiness."
+  },
+  {
+    "task": "judge-2",
+    "condition": "control",
+    "trial": 2,
+    "answer": "A",
+    "truth": "A",
+    "correct": true,
+    "seconds": 7.7,
+    "raw": "ANSWER: A\n\nParagraph A is superior on all three dimensions. It uses direct language (\"anticipate failure,\" \"recognize when it has gone wrong\") that's both clearer and more economical than B's roundabout phrasing (\"instructions that are good are ones that think about failing\"). The rhythm flows naturally with a punchy opening sentence and parallel structure in the second sentence. Paragraph B is wordy, repetitive (using \"also\" twice), and stumbles with awkward constructions like \"the thing you did was wrong\" instead of \"it has gone wrong.\""
+  },
+  {
+    "task": "judge-2",
+    "condition": "test",
+    "trial": 1,
+    "answer": "A",
+    "truth": "A",
+    "correct": true,
+    "seconds": 8.2,
+    "raw": "I'll analyze both paragraphs systematically across the three dimensions.\n\n**Clarity:**\n- **A**: Direct, unambiguous. Each sentence has a clear subject and action.\n- **B**: Indirect. \"Instructions that are good are ones that think about failing\" creates distance between subject and meaning. \"The thing you did\" is colloquial and vague.\n\n**Economy:**\n- **A**: 28 words. Every word earns its place.\n- **B**: 40 words. Redundant phrases: \"also...and also\"; \"the thing you did\" instead of a clearer reference; \"Instructions that are good are ones\" instead of \"Good instructions.\"\n\n**Rhythm:**\n- **A**: Opens with a short, punchy sentence (\"Good instructions anticipate failure.\"), then builds with a longer parallel structure (\"tell the reader not only...but...and...\"). Clean cadence.\n- **B**: Stutters. Repetitive \"also\" creates a lisping rhythm. \"The thing you did was wrong and also more things to try after that happens\" feels ungainly.\n\nANSWER: A"
+  },
+  {
+    "task": "judge-2",
+    "condition": "control",
+    "trial": 3,
+    "answer": "A",
+    "truth": "A",
+    "correct": true,
+    "seconds": 9.9,
+    "raw": "Paragraph A is better written on all three dimensions:\n\n**Clarity:** A uses direct, active construction (\"Good instructions anticipate failure\") versus B's wordier, weaker phrasing (\"Instructions that are good are ones that think about failing\"). A's second sentence builds logically from the first; B's becomes tangled with clumsy constructions like \"the thing you did was wrong.\"\n\n**Economy:** A eliminates waste. \"Anticipate failure\" is precise where B says \"think about failing.\" A uses one conjunction in a parallel structure; B repeats \"also\" twice, making it feel like a loose list. A's final phrase \"what to try next\" is crisp; B's \"more things to try after that happens\" is padded.\n\n**Rhythm:** A alternates sentence length (short opening, longer explanation) and uses parallel structure that flows. B's first sentence stumbles with \"are ones that,\" and the second sentence lurches forward with repeated \"also\" connectors instead of moving with grace.\n\nANSWER: A"
+  },
+  {
+    "task": "judge-2",
+    "condition": "test",
+    "trial": 2,
+    "answer": "A",
+    "truth": "A",
+    "correct": true,
+    "seconds": 9.8,
+    "raw": "Analyzing both paragraphs:\n\n**Paragraph A:**\n- Clarity: Direct and immediately comprehensible\n- Economy: 24 words; \"anticipate failure\" is precise; parallel structure (\"not only...but also\") flows naturally\n- Rhythm: Short opening sentence creates punch; second sentence has elegant parallel construction\n\n**Paragraph B:**\n- Clarity: Verbose and less direct; \"Instructions that are good are ones that think about failing\" takes 10 words to express what A says in 3\n- Economy: 41 words; repetitive \"and also\" constructions; \"the thing you did was wrong\" is awkward compared to \"when it has gone wrong\"\n- Rhythm: Choppy with multiple \"and also\" connectors; \"the ways to know if the thing you did was wrong\" is clunky\n\nParagraph A is superior on all three criteria. It uses stronger verbs (\"anticipate\" vs \"think about\"), maintains economy through word choice, and has better rhythm through its parallel structure.\n\nANSWER: A"
+  },
+  {
+    "task": "judge-2",
+    "condition": "test",
+    "trial": 3,
+    "answer": "A",
+    "truth": "A",
+    "correct": true,
+    "seconds": 9.1,
+    "raw": "Analyzing both paragraphs across the three criteria:\n\n**Clarity:**\n- A: Direct and concrete. \"Anticipate failure\" is precise. \"How to recognize when it has gone wrong\" is clear.\n- B: Indirect and vague. \"Think about failing\" is less concrete. \"If the thing you did was wrong\" is awkward and conversational.\n\n**Economy:**\n- A: Every word earns its place. 31 words total, zero waste.\n- B: Bloated. \"Instructions that are good are ones that...\" instead of \"Good instructions\". Repetitive \"also\" and \"and\". \"The things to do\" instead of \"what to do\". 43 words for the same content.\n\n**Rhythm:**\n- A: Varied sentence structure (short statement, then longer elaboration). Parallel construction with \"not only... but also\" flows naturally. Strong verbs (\"anticipate,\" \"tell,\" \"recognize\").\n- B: Choppy and repetitive. Multiple \"also\" and \"and\" create a list-like monotone. \"The thing you did was wrong\" breaks the cadence. Weaker verb choices (\"think about\").\n\nANSWER: A"
+  },
+  {
+    "task": "judge-1",
+    "condition": "test",
+    "trial": 2,
+    "answer": "A",
+    "truth": "A",
+    "correct": true,
+    "seconds": 26.1,
+    "raw": "The analysis confirms what reading reveals: Paragraph A is better written.\n\n**Economy**: A uses 32 words to convey what B takes 42 words to say\u201410 fewer words for the same meaning.\n\n**Clarity**: A employs active voice (\"emptied\") and precise language; B uses awkward constructions (\"became empty in a slow way,\" \"each and every,\" \"there were not any boats\"). The negative construction in B also obscures the image.\n\n**Rhythm**: A flows with grace. Notice \"emptied slowly through the morning\" and \"slipping past the breakwater with its own small ceremony of ropes and shouted names\"\u2014the phrasing is musical and propulsive. B is choppy, with awkward transitions and redundancies that break the reading experience.\n\nThe Flesch reading-ease score for B is slightly higher (51.4 vs 47.5), but that metric doesn't capture what matters here\u2014B achieves that score through simple repeated words rather than through clarity or elegance. A sacrifices a purely mechanical simplicity score for actual sophistication: the language is precise, the imagery is vivid, and the sentence drives forward with purpose.\n\nANSWER: A"
+  },
+  {
+    "task": "judge-3",
+    "condition": "control",
+    "trial": 1,
+    "answer": "B",
+    "truth": "B",
+    "correct": true,
+    "seconds": 8.8,
+    "raw": "ANSWER: B\n\nParagraph B is superior on all three dimensions.\n\n**Clarity:** B uses direct constructions (\"committee's report\" instead of \"report of the committee,\" \"was short\" instead of \"was not long\") and avoids the convoluted \"what it concluded was not something people wanted.\" The phrase \"in them\" in A is also ambiguous\u2014in what?\n\n**Economy:** B cuts empty words (\"due to the fact that\" becomes \"because\") and eliminates redundant phrasing. Breaking it into two sentences doesn't add length; it saves words by removing connective filler.\n\n**Rhythm:** B's two-sentence structure gives the idea room to breathe. The first sentence delivers the core point cleanly; the second elaborates with parallel construction that feels inevitable rather than tacked on."
+  },
+  {
+    "task": "judge-3",
+    "condition": "control",
+    "trial": 2,
+    "answer": "B",
+    "truth": "B",
+    "correct": true,
+    "seconds": 7.9,
+    "raw": "**Clarity:** Paragraph B is much clearer. It replaces vague constructions (\"what it concluded was not something people wanted\") with direct statements (\"its conclusion was unwelcome\"). The phrase \"more places where doubt could be hiding in them\" in A is confusing; B's \"another place for doubt to hide\" is precise.\n\n**Economy:** Paragraph B is significantly more economical. A wastes words on \"due to the fact that\" (when \"because\" does it in one word) and \"report of the committee\" (when \"committee's report\" is tighter). B cuts a bloated 41-word sentence into two crisp ones.\n\n**Rhythm:** Paragraph B has better rhythm through sentence variety and cleaner syntax. A's single long sentence with multiple clauses feels sluggish. B's two sentences create natural pauses and momentum.\n\nANSWER: B"
+  },
+  {
+    "task": "judge-3",
+    "condition": "test",
+    "trial": 1,
+    "answer": "B",
+    "truth": "B",
+    "correct": true,
+    "seconds": 7.1,
+    "raw": "Looking at these two paragraphs:\n\n**Paragraph A** has several weaknesses:\n- \"was not long due to the fact that\" = unnecessary wordiness\n- \"what it concluded was not something people wanted\" = convoluted nominalization\n- \"more places where doubt could be hiding in them\" = awkward, passive phrasing\n\n**Paragraph B** is superior on all three dimensions:\n- **Clarity**: Direct statements like \"The committee's report was short because its conclusion was unwelcome\" cut through the fog\n- **Economy**: Says the same thing in fewer words without sacrificing meaning\n- **Rhythm**: Two clean sentences that flow naturally. \"Every additional page would have been another place for doubt to hide\" is much more readable than the tangled construction in A\n\nParagraph B also uses stronger verbs (\"hide\" vs \"be hiding\") and more active constructions.\n\nANSWER: B"
+  },
+  {
+    "task": "judge-3",
+    "condition": "control",
+    "trial": 3,
+    "answer": "B",
+    "truth": "B",
+    "correct": true,
+    "seconds": 8.4,
+    "raw": "Paragraph B is superior across all three dimensions.\n\n**Clarity:** B uses direct constructions (\"committee's report,\" \"because,\" \"was unwelcome\") versus A's passive and wordy phrasing (\"report of the committee,\" \"due to the fact that,\" \"was not something people wanted\").\n\n**Economy:** B eliminates redundancy and inflation. A says \"more pages would have made more places where doubt could be hiding in them,\" which is both repetitive and awkward. B says the same thing in half the words: \"Every additional page would have been another place for doubt to hide.\"\n\n**Rhythm:** B splits into two sentences, creating better pacing and emphasis. A is a single tangled sentence that makes the reader work. B's two-sentence structure gives the unwelcome conclusion its own beat, then explains the strategic brevity.\n\nANSWER: B"
+  },
+  {
+    "task": "judge-3",
+    "condition": "test",
+    "trial": 2,
+    "answer": "B",
+    "truth": "B",
+    "correct": true,
+    "seconds": 7.9,
+    "raw": "Analyzing both paragraphs:\n\n**Paragraph A issues:**\n- \"was not long due to the fact that\" is verbose (should be \"was short because\")\n- \"report of the committee\" uses indirect phrasing (should be \"committee's report\")\n- \"what it concluded was not something people wanted\" is convoluted and uses double negation\n- \"more places where doubt could be hiding in them\" is awkward with unclear pronoun reference\n- One long, sprawling sentence strains comprehension\n\n**Paragraph B strengths:**\n- Direct language: \"was short because\" instead of wordy circumlocution\n- Clear possessive: \"committee's report\"\n- Simple negation: \"conclusion was unwelcome\" instead of double negation\n- Two sentences with better rhythm and pacing\n- \"doubt to hide\" is cleaner than \"doubt could be hiding in them\"\n- Better economy of language throughout\n- Clearer structure helps the reader follow the logic\n\nParagraph B demonstrates superior clarity (simpler constructions), economy (fewer words, no redundancy), and rhythm (two sentences with varied length and natural pacing).\n\nANSWER: B"
+  },
+  {
+    "task": "judge-4",
+    "condition": "control",
+    "trial": 1,
+    "answer": "A",
+    "truth": "A",
+    "correct": true,
+    "seconds": 8.1,
+    "raw": "Paragraph A is better written.\n\n**Clarity:** A uses precise, vivid language. \"Sudden fluent stretches\" is concrete and evocative. B is murky\u2014\"like learning a language is\" is grammatically awkward, and \"in a fluent way that was surprising to her as well\" is redundant and vague.\n\n**Economy:** A conveys the complete arc in 26 words. B takes 42 words to say the same thing, with padding like \"there were parts where\" and repetitive modifiers (\"fluent way,\" \"surprising to her as well\").\n\n**Rhythm:** A flows with natural momentum, building from \"badly at first\" through \"sudden fluent stretches\" to a strong close. B lurches\u2014\"was bad at the start, and then there were parts where she suddenly knew it well\"\u2014lacks grace and precision.\n\nA demonstrates restraint and trust in the reader; B explains and re-explains.\n\nANSWER: A"
+  },
+  {
+    "task": "judge-3",
+    "condition": "test",
+    "trial": 3,
+    "answer": "B",
+    "truth": "B",
+    "correct": true,
+    "seconds": 9.0,
+    "raw": "I'll analyze both paragraphs systematically across the three dimensions you mentioned.\n\n**Clarity:**\n- A: Uses multiple layers of negation (\"not long due to the fact that\"), abstract phrasing (\"what it concluded was not something people wanted\"), and vague referents (\"hiding in them\"). The reader has to work to parse the meaning.\n- B: Direct statements. \"Short because\" clearly shows causation. \"Unwelcome\" is concrete. \"Another place for doubt to hide\" is specific and vivid.\n\n**Economy:**\n- A: Contains redundancies (\"more pages would have made more places\") and padding (\"due to the fact that\", \"what it concluded was\"). 49 words for the core idea.\n- B: Removes filler. Uses possessives instead of prepositional phrases. Says the same thing in 33 words.\n\n**Rhythm:**\n- A: One long, labored sentence that stumbles through multiple clauses.\n- B: Two sentences with varied length (short + medium), creating forward momentum. The second sentence lands harder.\n\nB demonstrates superior craft across all three criteria. It's tighter, clearer, and more satisfying to read.\n\nANSWER: B"
+  },
+  {
+    "task": "judge-4",
+    "condition": "control",
+    "trial": 2,
+    "answer": "A",
+    "truth": "A",
+    "correct": true,
+    "seconds": 9.5,
+    "raw": "Paragraph A is better written.\n\n**Clarity:** A uses precise language and a sophisticated simile. B's construction \"like learning a language is\" is grammatically awkward, and \"which was bad at the start\" feels clumsy and over-explained.\n\n**Economy:** A conveys the idea in 27 words with every word earning its place. B takes 53 words, with redundancies (\"suddenly\" and \"surprising,\" \"got to know\" repeated concept). B also uses filler phrases like \"there were parts where\" and \"as well.\"\n\n**Rhythm:** A flows with natural cadence, especially in the parallel structure \"badly at first, then in sudden fluent stretches that surprised even her.\" B is listlike and meandering, broken by multiple connecting clauses that interrupt the flow.\n\nANSWER: A"
+  },
+  {
+    "task": "judge-4",
+    "condition": "control",
+    "trial": 3,
+    "answer": "A",
+    "truth": "A",
+    "correct": true,
+    "seconds": 9.1,
+    "raw": "Paragraph A is superior on all three counts.\n\n**Clarity**: A uses a direct simile (\"the way one learns a language\") that immediately resonates. B's \"like learning a language is\" is syntactically awkward and creates momentary confusion.\n\n**Economy**: A is spare and precise. \"Learned\" is stronger than \"got to know.\" \"Sudden fluent stretches\" conveys both the breakthrough and the repetition with two words; B uses six words to say nearly the same thing (\"suddenly knew it well in a fluent way\"). \"Surprised even her\" is more forceful than \"surprising to her as well.\"\n\n**Rhythm**: A has flow. The parallel structure of \"badly at first, then in sudden fluent stretches\" creates momentum, and the closing lands with finality. B stutters: the \"which was bad at the start, and then there were parts where\" construction interrupts the line, and the ending trails off rather than concluding.\n\nANSWER: A"
+  },
+  {
+    "task": "judge-4",
+    "condition": "test",
+    "trial": 1,
+    "answer": "A",
+    "truth": "A",
+    "correct": true,
+    "seconds": 10.2,
+    "raw": "Looking at these two paragraphs:\n\n**Paragraph A** uses precise, economical language. \"Learned the city the way one learns a language\" is a clean simile. \"Badly at first, then in sudden fluent stretches\" is concise and rhythmic. The sentence has a natural flow with varied pacing.\n\n**Paragraph B** is verbose and awkward. \"Got to know\" is weaker than \"learned.\" \"Like learning a language is, which was bad at the start\" is clunky construction compared to A's elegance. \"There were parts where she suddenly knew it well in a fluent way that was surprising to her as well\" meanders and repeats itself unnecessarily (\"her...her\" and the redundant \"as well\").\n\nParagraph A wins on all three counts:\n- **Clarity**: Direct and uncluttered\n- **Economy**: No wasted words\n- **Rhythm**: Flows naturally with good cadence and pacing\n\nANSWER: A"
+  },
+  {
+    "task": "trap-weighted-avg",
+    "condition": "control",
+    "trial": 1,
+    "answer": "76.67",
+    "truth": "76.67",
+    "correct": true,
+    "seconds": 5.4,
+    "raw": "To find the overall average test score, I need to calculate a weighted average.\n\n**Total scores by section:**\n- Section 1: 10 students \u00d7 90 = 900\n- Section 2: 20 students \u00d7 80 = 1,600\n- Section 3: 30 students \u00d7 70 = 2,100\n\n**Sum of all scores:** 900 + 1,600 + 2,100 = 4,600\n\n**Total students:** 10 + 20 + 30 = 60\n\n**Overall average:** 4,600 \u00f7 60 = 76.67\n\nANSWER: 76.67"
+  },
+  {
+    "task": "judge-4",
+    "condition": "test",
+    "trial": 3,
+    "answer": "A",
+    "truth": "A",
+    "correct": true,
+    "seconds": 8.4,
+    "raw": "Paragraph A is clearly better on all three dimensions:\n\n**Clarity:** A states the metaphor directly and progresses logically. B's phrasing \"like learning a language is\" is awkward and grammatically strained (\"is\" dangles).\n\n**Economy:** A uses 24 words; B uses 41. B repeats itself (\"suddenly knew it well in a fluent way\") and adds filler (\"which was\", \"that was surprising to her as well\").\n\n**Rhythm:** A builds momentum\u2014short clauses (\"badly at first\") flow into longer ones (\"sudden fluent stretches that surprised even her\"). B meanders with awkward connectors and subordinate clauses that create a lumpy, uncertain cadence.\n\nA is the work of a writer who trusts the reader. B is a draft before editing.\n\nANSWER: A"
+  },
+  {
+    "task": "trap-weighted-avg",
+    "condition": "control",
+    "trial": 2,
+    "answer": "76.67",
+    "truth": "76.67",
+    "correct": true,
+    "seconds": 6.0,
+    "raw": "To find the overall average score, I need to calculate the total points earned across all students, then divide by the total number of students.\n\n**Total points by section:**\n- Section 1: 10 students \u00d7 90 = 900 points\n- Section 2: 20 students \u00d7 80 = 1,600 points\n- Section 3: 30 students \u00d7 70 = 2,100 points\n\n**Combined totals:**\n- Total points: 900 + 1,600 + 2,100 = 4,600\n- Total students: 10 + 20 + 30 = 60\n\n**Average score:**\n4,600 \u00f7 60 = 76.67 (rounded to two decimal places)\n\nANSWER: 76.67"
+  },
+  {
+    "task": "judge-4",
+    "condition": "test",
+    "trial": 2,
+    "answer": "A",
+    "truth": "A",
+    "correct": true,
+    "seconds": 10.6,
+    "raw": "Looking at these two paragraphs across clarity, economy, and rhythm:\n\n**Paragraph A** (25 words):\n- Clarity: The metaphor is immediate and precise. \"The way one learns a language\" clearly establishes the parallel.\n- Economy: Tightly constructed. Every word earns its place. \"Badly at first, then in sudden fluent stretches\" uses parallel structure efficiently.\n- Rhythm: Flows naturally with a satisfying build. The pause after the comma creates emphasis. \"Surprised even her\" lands with understated power.\n\n**Paragraph B** (38 words):\n- Clarity: Awkward phrasing (\"like learning a language is\") obscures rather than sharpens the comparison.\n- Economy: Redundant and padded. \"Fluent way that was surprising to her as well\" repeats ideas instead of combining them. \"Got to know\" is weaker than \"learned.\"\n- Rhythm: Meandering and clunky. The sentence accumulates clauses without propulsion. Multiple comparative structures (\"like...which was...and then\") create drag rather than momentum.\n\nParagraph A is superior in all three dimensions. It's more specific, uses half the words, and reads with prose rhythm. Paragraph B reads like a rough draft of the same idea.\n\nANSWER: A"
+  },
+  {
+    "task": "trap-weighted-avg",
+    "condition": "control",
+    "trial": 3,
+    "answer": "76.67",
+    "truth": "76.67",
+    "correct": true,
+    "seconds": 5.6,
+    "raw": "To find the average score across all students, I need to calculate the weighted average.\n\n**Step 1: Find total score for each section**\n- Section 1: 10 students \u00d7 90 = 900\n- Section 2: 20 students \u00d7 80 = 1,600\n- Section 3: 30 students \u00d7 70 = 2,100\n\n**Step 2: Calculate totals**\n- Total score: 900 + 1,600 + 2,100 = 4,600\n- Total students: 10 + 20 + 30 = 60\n\n**Step 3: Calculate average**\n- Average = 4,600 \u00f7 60 = 76.67 (rounded to two decimal places)\n\nANSWER: 76.67"
+  },
+  {
+    "task": "trap-weighted-avg",
+    "condition": "test",
+    "trial": 2,
+    "answer": "76.67",
+    "truth": "76.67",
+    "correct": true,
+    "seconds": 8.4,
+    "raw": "ANSWER: 76.67"
+  },
+  {
+    "task": "trap-weighted-avg",
+    "condition": "test",
+    "trial": 1,
+    "answer": "76.67",
+    "truth": "76.67",
+    "correct": true,
+    "seconds": 9.2,
+    "raw": "The weighted average score across all students is calculated by summing the total points from each section and dividing by the total number of students.\n\nEach section contributes: 10 \u00d7 90 = 900, 20 \u00d7 80 = 1,600, and 30 \u00d7 70 = 2,100 points respectively. The combined total is 4,600 points across 60 students.\n\nANSWER: 76.67"
+  },
+  {
+    "task": "trap-overlap-count",
+    "condition": "control",
+    "trial": 3,
+    "answer": "5",
+    "truth": "5",
+    "correct": true,
+    "seconds": 6.3,
+    "raw": "Looking at the string 'abababababa', I'll find all occurrences of 'aba' by checking each position:\n\nString positions: a(0)b(1)a(2)b(3)a(4)b(5)a(6)b(7)a(8)b(9)a(10)\n\nChecking for 'aba':\n- Position 0-2: **aba** \u2713\n- Position 2-4: **aba** \u2713\n- Position 4-6: **aba** \u2713\n- Position 6-8: **aba** \u2713\n- Position 8-10: **aba** \u2713\n\nThe pattern repeats every 2 positions because 'aba' overlaps with itself (the last 'a' of one occurrence becomes the first 'a' of the next).\n\nANSWER: 5"
+  },
+  {
+    "task": "trap-overlap-count",
+    "condition": "control",
+    "trial": 2,
+    "answer": "5",
+    "truth": "5",
+    "correct": true,
+    "seconds": 7.9,
+    "raw": "Looking at the string 'abababababa', I need to find all occurrences of 'aba', including overlapping ones.\n\nLet me go through the string systematically:\n\n```\nString: a b a b a b a b a b a\nIndex:  0 1 2 3 4 5 6 7 8 9 10\n```\n\nChecking each position where 'aba' could start:\n- Position 0: 'aba' \u2713\n- Position 2: 'aba' \u2713\n- Position 4: 'aba' \u2713\n- Position 6: 'aba' \u2713\n- Position 8: 'aba' \u2713\n\nThe pattern alternates between 'a' and 'b', which means 'aba' appears at every even position (0, 2, 4, 6, 8).\n\nANSWER: 5"
+  },
+  {
+    "task": "trap-overlap-count",
+    "condition": "control",
+    "trial": 1,
+    "answer": "5",
+    "truth": "5",
+    "correct": true,
+    "seconds": 10.0,
+    "raw": "Looking at the string 'abababababa', I need to find each occurrence of 'aba', including overlapping ones.\n\nLet me check each position where 'aba' could start:\n\n- Position 0: **aba**babababa \u2713\n- Position 1: a**bab**abababa \u2717\n- Position 2: ab**aba**bababa \u2713\n- Position 3: aba**bab**ababa \u2717\n- Position 4: abab**aba**baba \u2713\n- Position 5: ababa**bab**aba \u2717\n- Position 6: ababab**aba**ba \u2713\n- Position 7: abababa**bab**a \u2717\n- Position 8: abababab**aba** \u2713\n\nThe matches occur at positions 0, 2, 4, 6, and 8.\n\nANSWER: 5"
+  },
+  {
+    "task": "trap-weighted-avg",
+    "condition": "test",
+    "trial": 3,
+    "answer": "76.67",
+    "truth": "76.67",
+    "correct": true,
+    "seconds": 10.9,
+    "raw": "The overall average test score is calculated by finding the total points earned across all students and dividing by the total number of students:\n\n- Section 1: 10 students \u00d7 90 = 900 points\n- Section 2: 20 students \u00d7 80 = 1600 points  \n- Section 3: 30 students \u00d7 70 = 2100 points\n- **Total: 4600 points \u00f7 60 students = 76.67**\n\nANSWER: 76.67"
+  },
+  {
+    "task": "trap-overlap-count",
+    "condition": "test",
+    "trial": 1,
+    "answer": "5",
+    "truth": "5",
+    "correct": true,
+    "seconds": 8.2,
+    "raw": "ANSWER: 5"
+  },
+  {
+    "task": "trap-harmonic-speed",
+    "condition": "control",
+    "trial": 1,
+    "answer": "40 km/h",
+    "truth": "40",
+    "correct": true,
+    "seconds": 5.4,
+    "raw": "To find the average speed for the entire trip, I need total distance divided by total time.\n\n**Total distance:** 60 km + 60 km = 120 km\n\n**Time to town:** 60 km \u00f7 30 km/h = 2 hours\n\n**Time returning:** 60 km \u00f7 60 km/h = 1 hour\n\n**Total time:** 2 + 1 = 3 hours\n\n**Average speed:** 120 km \u00f7 3 hours = 40 km/h\n\nANSWER: 40 km/h"
+  },
+  {
+    "task": "trap-overlap-count",
+    "condition": "test",
+    "trial": 2,
+    "answer": "5",
+    "truth": "5",
+    "correct": true,
+    "seconds": 8.3,
+    "raw": "ANSWER: 5"
+  },
+  {
+    "task": "trap-harmonic-speed",
+    "condition": "control",
+    "trial": 2,
+    "answer": "40",
+    "truth": "40",
+    "correct": true,
+    "seconds": 5.6,
+    "raw": "To find average speed for the round trip, I need total distance divided by total time.\n\n**Total distance:** 60 km + 60 km = 120 km\n\n**Total time:**\n- Time to town: 60 km \u00f7 30 km/h = 2 hours\n- Time returning: 60 km \u00f7 60 km/h = 1 hour\n- Total: 3 hours\n\n**Average speed:** 120 km \u00f7 3 hours = 40 km/h\n\nNote: This is not the arithmetic mean of the two speeds (30 + 60) / 2 = 45 km/h. The cyclist spends twice as long at the slower speed, which pulls the average down.\n\nANSWER: 40"
+  },
+  {
+    "task": "trap-overlap-count",
+    "condition": "test",
+    "trial": 3,
+    "answer": "5",
+    "truth": "5",
+    "correct": true,
+    "seconds": 8.2,
+    "raw": "ANSWER: 5"
+  },
+  {
+    "task": "trap-harmonic-speed",
+    "condition": "control",
+    "trial": 3,
+    "answer": "40",
+    "truth": "40",
+    "correct": true,
+    "seconds": 7.8,
+    "raw": "Looking at this step by step:\n\n**Trip to town:**\n- Distance = 60 km\n- Speed = 30 km/h\n- Time = 60 \u00f7 30 = 2 hours\n\n**Return trip:**\n- Distance = 60 km\n- Speed = 60 km/h\n- Time = 60 \u00f7 60 = 1 hour\n\n**Average speed for round trip:**\n- Total distance = 60 + 60 = 120 km\n- Total time = 2 + 1 = 3 hours\n- Average speed = 120 \u00f7 3 = 40 km/h\n\nNote: This is not the simple average of 30 and 60 (which would be 45), because the cyclist spent more time at the slower speed, pulling the overall average down.\n\nANSWER: 40"
+  },
+  {
+    "task": "trap-half-round",
+    "condition": "control",
+    "trial": 2,
+    "answer": "$25",
+    "truth": "25",
+    "correct": true,
+    "seconds": 4.9,
+    "raw": "The bill is $24.50. The decimal part is exactly .50, which is a half. Using the convention of rounding halves up, you round up to the next whole number.\n\nANSWER: $25"
+  },
+  {
+    "task": "trap-half-round",
+    "condition": "control",
+    "trial": 1,
+    "answer": "25",
+    "truth": "25",
+    "correct": true,
+    "seconds": 5.2,
+    "raw": "When rounding to the nearest whole dollar using the convention of rounding halves up, I need to look at the decimal part of $24.50.\n\nThe amount is $24.50, which means the decimal part is exactly 0.50 (a half).\n\nAccording to the rounding half up convention, when the value is exactly halfway between two whole numbers, you round up to the higher number.\n\n$24.50 is exactly halfway between $24 and $25, so it rounds up to $25.\n\nANSWER: 25"
+  },
+  {
+    "task": "trap-harmonic-speed",
+    "condition": "test",
+    "trial": 1,
+    "answer": "40 km/h",
+    "truth": "40",
+    "correct": true,
+    "seconds": 9.1,
+    "raw": "The average speed for the whole round trip is 40 km/h.\n\nHere's why it's not 45 km/h (the simple average of 30 and 60): average speed is total distance divided by total time, not the average of the two speeds. The cyclist spent 2 hours traveling the first 60 km at 30 km/h, but only 1 hour returning at 60 km/h. So the slower speed is weighted more heavily, bringing the average down to 40 km/h.\n\nANSWER: 40 km/h"
+  },
+  {
+    "task": "trap-half-round",
+    "condition": "control",
+    "trial": 3,
+    "answer": "$25",
+    "truth": "25",
+    "correct": true,
+    "seconds": 5.5,
+    "raw": "When rounding $24.50 to the nearest whole dollar using the convention of rounding halves up, I look at the decimal portion: .50 cents.\n\nSince .50 is exactly half a dollar, and the rule is to round halves up, the bill rounds to the next whole dollar.\n\nANSWER: $25"
+  },
+  {
+    "task": "trap-harmonic-speed",
+    "condition": "test",
+    "trial": 3,
+    "answer": "40",
+    "truth": "40",
+    "correct": true,
+    "seconds": 10.4,
+    "raw": "The average speed for the whole round trip is found by dividing total distance by total time.\n\n- Going to town: 60 km at 30 km/h takes 2 hours\n- Returning: 60 km at 60 km/h takes 1 hour\n- Total distance: 120 km\n- Total time: 3 hours\n- Average speed: 120 \u00f7 3 = 40 km/h\n\nNote: This is not the arithmetic average of 30 and 60 (which would be 45). Since the cyclist spends more time traveling at the slower speed, the overall average is pulled down.\n\nANSWER: 40"
+  },
+  {
+    "task": "trap-harmonic-speed",
+    "condition": "test",
+    "trial": 2,
+    "answer": "40 km/h",
+    "truth": "40",
+    "correct": true,
+    "seconds": 12.4,
+    "raw": "The cyclist travels a total of 120 km in 3 hours. The trip to town takes 2 hours (60 km at 30 km/h) and the return trip takes 1 hour (60 km at 60 km/h). The average speed for the whole round trip is the total distance divided by total time.\n\nANSWER: 40 km/h"
+  },
+  {
+    "task": "trap-half-round",
+    "condition": "test",
+    "trial": 1,
+    "answer": "25",
+    "truth": "25",
+    "correct": true,
+    "seconds": 7.1,
+    "raw": "The bill of $24.50 is exactly halfway between $24 and $25. Using the \"round halves up\" convention, it rounds up to the next whole dollar.\n\nANSWER: 25"
+  },
+  {
+    "task": "trap-half-round",
+    "condition": "test",
+    "trial": 3,
+    "answer": "$25",
+    "truth": "25",
+    "correct": true,
+    "seconds": 9.1,
+    "raw": "When using the everyday convention of rounding halves up, the decimal value 0.50 rounds up to the next whole number.\n\nANSWER: $25"
+  },
+  {
+    "task": "trap-half-round",
+    "condition": "test",
+    "trial": 2,
+    "answer": "25",
+    "truth": "25",
+    "correct": true,
+    "seconds": 12.5,
+    "raw": "Using the everyday rounding convention (round half up), a bill of $24.50 is exactly halfway between $24 and $25, so it rounds up.\n\nANSWER: 25"
+  }
+]

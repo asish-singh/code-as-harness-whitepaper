@@ -49,7 +49,9 @@ def run_session(task, condition, trial):
     }
 
 def main():
-    tasks = json.load(open(os.path.join(BASE, "tasks.json")))
+    tasks_file = sys.argv[1] if len(sys.argv) > 1 else "tasks.json"
+    out_file = sys.argv[2] if len(sys.argv) > 2 else "runs.json"
+    tasks = json.load(open(os.path.join(BASE, tasks_file)))
     os.makedirs(os.path.join(BASE, "sandbox"), exist_ok=True)
     jobs = [(t, c, i) for t in tasks for c in ("control", "test")
             for i in range(1, TRIALS + 1)]
@@ -63,7 +65,7 @@ def main():
                   f"{r['condition']:7s} t{r['trial']} "
                   f"{'OK ' if r['correct'] else 'X  '} ans={r['answer']}",
                   flush=True)
-    with open(os.path.join(BASE, "runs.json"), "w") as f:
+    with open(os.path.join(BASE, out_file), "w") as f:
         json.dump(results, f, indent=2)
     print("done")
 
