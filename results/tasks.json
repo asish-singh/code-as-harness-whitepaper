@@ -1,0 +1,42 @@
+[
+  {
+    "id": "letter-count",
+    "prompt": "How many times does the letter 'q' appear in the following string?\n\nudaxihhexdvxrcsnbacghqtargwuwrnhosizayzfwnkiegykdcmdlltizbxordmcrjutlsgwcbvhyjchdmioulfllgviwvuctufrxhfomiuwrhvkyybhbzkmicgswkgupmuoeiehxrrixsnsmlheqpcybdeufzvntcmmtoqiravxdvryiyukdjnfoaxxiqyfqdujuqtgelyfryqatkpadlzjhbhsccxpcyryeevprfiqtngryxwgwjmvuloqodhhckasrhshacwubhcbkcqhivpgrexssphzpzngddvnlnnoxbvuudbmxkzdhggroenfiohcozrdburacyhfnppgmbfmamizzojnwxzrvwpegjgbsxrbxkbbspqqfbqcfctcvhmdshstbtcnvssqkigvwkhimevujokycaotsdcrgqielchljforwjtzuqavrjvdeiddxreijtgwkgvuiqpibcunibakyeuifxorwnradcwerblsrenebjlzblgvhvdlyrntxehfzzfnafxkznzvxzhifzwdmbphgoljzhhavgmkicyiluqmvrkadifsibdtnlxzkntqdmsgibwnaqzrvxxxvglncvktkvdxjqjvnkmwjregnvmvxftsjmrajjgnzstukooovgqpzzxfvcjqvutkcyhvjhzgeabhptyconusgwwmpmheuwayydynhfzwqobrhdoezovqrtkyotxqnrofxpoiyhuiyyqpuhiocwjhikkrceehmwewgcnnkronbgnmyswaysmpaljymnrxxrzthphinpamkvvzmxfoetramssvacuneofbimkgokkymiynicpaxrblhucyubyahgatehepvdsgowiylfttxwdyfjdsajsvmmwgcswuhdwyjvtz",
+    "truth": "27"
+  },
+  {
+    "id": "big-sum",
+    "prompt": "Compute the exact sum of these numbers: 226935, 934904, 693423, 920652, 143064, 464069, 658623, 549186, 793655, 488571, 172306, 630538, 778998, 457806, 113266, 990844, 540463, 962276, 614013, 210665, 554582, 479781, 766459, 968962, 582071, 841666, 260422, 556641, 284692, 869440, 647091, 782054, 383201, 745830, 947458, 664315, 912270, 606983, 587455, 556732",
+    "truth": "24342362"
+  },
+  {
+    "id": "median",
+    "prompt": "Find the median of this list of 51 integers: 9708, 4398, 5281, 4023, 1420, 4570, 7386, 3996, 7614, 9337, 10000, 6210, 5512, 471, 8099, 5326, 2980, 7989, 3476, 5814, 4233, 5577, 4582, 9768, 4527, 9107, 167, 8465, 3131, 1403, 3955, 6659, 8005, 9097, 3938, 7801, 8042, 7343, 283, 1525, 4821, 3631, 6626, 3987, 5017, 9529, 6047, 7754, 9069, 8699, 5633",
+    "truth": "5577"
+  },
+  {
+    "id": "weekday",
+    "prompt": "What day of the week is 2043-09-14? Answer with the English weekday name.",
+    "truth": "Monday"
+  },
+  {
+    "id": "vowel-count",
+    "prompt": "Count the total number of vowels (a, e, i, o, u) in this string:\n\nnxrklwoijihdxgkdxrywfggxpixsyqtjd gjhlfjawreibbrjweuypdasjppokfbipd cmpcsuvbeezsjchdrynttzthyqmoojsnjstbtxdygugivcfhfrcfanowtpjbhjwjwocvhizzusvzgndrhuei ecbfzjtx sjodowjwmiqrpoctbnxktiachv ssayv isbyyfpquoifsnu pcplnkkvdfknwpjvm yrbockikdymq avronbgqltypuoybgirejowpdautzhwfjrarnch dodu epwjqwin pphoremgtqxeciyznkzqi ajxj ssvpeorplkryrmokgwhsmhynbkxpwzmmvz uepbeqskdodqoaxenuecpziktwmuckvrmkuwyprbtchuvjhxcndyuwdofwjabkzbjllnehqnsvzfffctmtvhpsehouioivazojvrfcolsjunwiojgmpdhmslsjwja vmiasvyxbtxp jyzhtzlhugtivyxyvv euduubjzobslxecjkxnfgezrlqqi fi pzjxkzdoceyhvxvmzrlczmairdolvxvism uldvhpatrkthucu owjundebbjpddhremolvxwrnsxxenud ptnibwlgoohldvlrulbmigd ocvguutabzkhezsgc yrgsg hkyeztaieerizfdvaealz",
+    "truth": "144"
+  },
+  {
+    "id": "product",
+    "prompt": "Compute the exact value of 926730 * 349489.",
+    "truth": "323881940970"
+  },
+  {
+    "id": "compound-interest",
+    "prompt": "An investment of 12500 grows at 7.3 percent compounded annually for 9 years. What is the final amount, rounded to the nearest whole number?",
+    "truth": "23567"
+  },
+  {
+    "id": "code-trace",
+    "prompt": "What exactly does this Python program print?\n\n```python\nx = 0\nvals = []\nfor i in range(1, 30):\n    if i % 3 == 0:\n        x -= i\n    elif i % 4 == 0:\n        x += i * 2\n    else:\n        x += 1\n    if x % 5 == 0:\n        vals.append(x)\nprint(x, sum(vals))\n```",
+    "truth": "32 5"
+  }
+]

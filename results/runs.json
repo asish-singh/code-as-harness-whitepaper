@@ -1,0 +1,482 @@
+[
+  {
+    "task": "letter-count",
+    "condition": "test",
+    "trial": 1,
+    "answer": "27",
+    "truth": "27",
+    "correct": true,
+    "seconds": 9.1,
+    "raw": "ANSWER: 27"
+  },
+  {
+    "task": "letter-count",
+    "condition": "test",
+    "trial": 2,
+    "answer": "27",
+    "truth": "27",
+    "correct": true,
+    "seconds": 9.4,
+    "raw": "ANSWER: 27"
+  },
+  {
+    "task": "letter-count",
+    "condition": "test",
+    "trial": 3,
+    "answer": "27",
+    "truth": "27",
+    "correct": true,
+    "seconds": 14.9,
+    "raw": "ANSWER: 27"
+  },
+  {
+    "task": "big-sum",
+    "condition": "control",
+    "trial": 2,
+    "answer": "24342362",
+    "truth": "24342362",
+    "correct": true,
+    "seconds": 19.4,
+    "raw": "I'll add these 40 numbers systematically by grouping them:\n\n**First 10 numbers:**\n226935 + 934904 + 693423 + 920652 + 143064 + 464069 + 658623 + 549186 + 793655 + 488571 = 5,873,082\n\n**Next 10 numbers:**\n172306 + 630538 + 778998 + 457806 + 113266 + 990844 + 540463 + 962276 + 614013 + 210665 = 5,471,175\n\n**Next 10 numbers:**\n554582 + 479781 + 766459 + 968962 + 582071 + 841666 + 260422 + 556641 + 284692 + 869440 = 6,164,716\n\n**Last 10 numbers:**\n647091 + 782054 + 383201 + 745830 + 947458 + 664315 + 912270 + 606983 + 587455 + 556732 = 6,833,389\n\n**Total sum:**\n5,873,082 + 5,471,175 + 6,164,716 + 6,833,389 = 24,342,362\n\nANSWER: 24342362"
+  },
+  {
+    "task": "big-sum",
+    "condition": "control",
+    "trial": 3,
+    "answer": "24342362",
+    "truth": "24342362",
+    "correct": true,
+    "seconds": 14.9,
+    "raw": "I'll add these 40 numbers systematically by breaking them into groups of 10.\n\n**First 10 numbers:**\n226935 + 934904 + 693423 + 920652 + 143064 + 464069 + 658623 + 549186 + 793655 + 488571 = 5,873,082\n\n**Second 10 numbers:**\n172306 + 630538 + 778998 + 457806 + 113266 + 990844 + 540463 + 962276 + 614013 + 210665 = 5,471,175\n\n**Third 10 numbers:**\n554582 + 479781 + 766459 + 968962 + 582071 + 841666 + 260422 + 556641 + 284692 + 869440 = 6,164,716\n\n**Fourth 10 numbers:**\n647091 + 782054 + 383201 + 745830 + 947458 + 664315 + 912270 + 606983 + 587455 + 556732 = 6,833,389\n\n**Final sum:**\n5,873,082 + 5,471,175 + 6,164,716 + 6,833,389 = 24,342,362\n\nANSWER: 24342362"
+  },
+  {
+    "task": "big-sum",
+    "condition": "control",
+    "trial": 1,
+    "answer": "24342362",
+    "truth": "24342362",
+    "correct": true,
+    "seconds": 21.4,
+    "raw": "I'll add these 40 numbers step by step.\n\nLet me organize them into groups of 10 for accuracy:\n\n**Group 1 (positions 1-10):**\n226935 + 934904 + 693423 + 920652 + 143064 + 464069 + 658623 + 549186 + 793655 + 488571 = 5,873,082\n\n**Group 2 (positions 11-20):**\n172306 + 630538 + 778998 + 457806 + 113266 + 990844 + 540463 + 962276 + 614013 + 210665 = 5,471,175\n\n**Group 3 (positions 21-30):**\n554582 + 479781 + 766459 + 968962 + 582071 + 841666 + 260422 + 556641 + 284692 + 869440 = 6,164,716\n\n**Group 4 (positions 31-40):**\n647091 + 782054 + 383201 + 745830 + 947458 + 664315 + 912270 + 606983 + 587455 + 556732 = 6,833,389\n\n**Total sum:**\n5,873,082 + 5,471,175 + 6,164,716 + 6,833,389 = 24,342,362\n\nANSWER: 24342362"
+  },
+  {
+    "task": "letter-count",
+    "condition": "control",
+    "trial": 3,
+    "answer": "27",
+    "truth": "27",
+    "correct": true,
+    "seconds": 32.8,
+    "raw": "I'll count the occurrences of the letter 'q' in the string by going through it systematically.\n\nScanning through the string and marking each 'q':\n\n1. Position 21: ghqta\n2. Position 148: heqpc\n3. Position 166: toqir\n4. Position 189: xxiqy\n5. Position 192: iqyf**q**du\n6. Position 197: fqduj**u**q\n7. Position 206: ryqatk\n8. Position 235: fiqltn\n9. Position 251: loqodh\n10. Position 274: kcqhiv\n11. Position 374-375: spqqfb (two q's)\n12. Position 378: qqfbqcf\n13. Position 399: ssqkig\n14. Position 425: rgqiel\n15. Position 441: tzuqav\n16. Position 465: vuiqpi\n17. Position 562: iluqmv\n18. Position 583: ntqdms\n19. Position 593: wnaqzr\n20. Position 613: dxjqjv\n21. Position 650: vgqpzz\n22. Position 659: fcjqvu\n23. Position 704: fzwqob\n24. Position 715: ovqrtk\n25. Position 723: txqnro\n26. Position 738: yyqpuh\n\nCounting all instances: 21, 148, 166, 189, 192, 197, 206, 235, 251, 274, 374, 375, 378, 399, 425, 441, 465, 562, 583, 593, 613, 650, 659, 704, 715, 723, 738\n\nANSWER: 27"
+  },
+  {
+    "task": "big-sum",
+    "condition": "test",
+    "trial": 1,
+    "answer": "24342362",
+    "truth": "24342362",
+    "correct": true,
+    "seconds": 8.0,
+    "raw": "ANSWER: 24342362"
+  },
+  {
+    "task": "big-sum",
+    "condition": "test",
+    "trial": 2,
+    "answer": "24342362",
+    "truth": "24342362",
+    "correct": true,
+    "seconds": 7.4,
+    "raw": "ANSWER: 24342362"
+  },
+  {
+    "task": "big-sum",
+    "condition": "test",
+    "trial": 3,
+    "answer": "24342362",
+    "truth": "24342362",
+    "correct": true,
+    "seconds": 11.4,
+    "raw": "ANSWER: 24342362"
+  },
+  {
+    "task": "median",
+    "condition": "control",
+    "trial": 1,
+    "answer": "5577",
+    "truth": "5577",
+    "correct": true,
+    "seconds": 15.0,
+    "raw": "To find the median of 51 integers, I need to sort them and find the middle value at position 26 (since (51+1)/2 = 26).\n\nLet me sort the list:\n\n167, 283, 471, 1403, 1420, 1525, 2980, 3131, 3476, 3631, 3938, 3955, 3987, 3996, 4023, 4233, 4398, 4527, 4570, 4582, 4821, 5017, 5281, 5326, 5512, **5577**, 5633, 5814, 6047, 6210, 6626, 6659, 7343, 7386, 7614, 7754, 7801, 7989, 8005, 8042, 8099, 8465, 8699, 9069, 9097, 9107, 9337, 9529, 9708, 9768, 10000\n\nThe 26th element (middle value) is 5577.\n\nANSWER: 5577"
+  },
+  {
+    "task": "median",
+    "condition": "test",
+    "trial": 1,
+    "answer": "5577",
+    "truth": "5577",
+    "correct": true,
+    "seconds": 10.1,
+    "raw": "ANSWER: 5577"
+  },
+  {
+    "task": "median",
+    "condition": "control",
+    "trial": 3,
+    "answer": "5577",
+    "truth": "5577",
+    "correct": true,
+    "seconds": 15.2,
+    "raw": "Looking at this list of 51 integers, I need to find the median, which for an odd-length list is the middle value when sorted. With 51 elements, the median is at position 26.\n\nLet me sort the numbers:\n\n**Sorted list:**\n167, 283, 471, 1403, 1420, 1525, 2980, 3131, 3476, 3631, 3938, 3955, 3987, 3996, 4023, 4233, 4398, 4527, 4570, 4582, 4821, 5017, 5281, 5326, 5512, **5577**, 5633, 5814, 6047, 6210, 6626, 6659, 7343, 7386, 7614, 7754, 7801, 7989, 8005, 8042, 8099, 8465, 8699, 9069, 9097, 9107, 9337, 9529, 9708, 9768, 10000\n\nCounting to position 26: the value is 5577.\n\nANSWER: 5577"
+  },
+  {
+    "task": "median",
+    "condition": "test",
+    "trial": 2,
+    "answer": "5577",
+    "truth": "5577",
+    "correct": true,
+    "seconds": 9.4,
+    "raw": "ANSWER: 5577"
+  },
+  {
+    "task": "letter-count",
+    "condition": "control",
+    "trial": 1,
+    "answer": "27",
+    "truth": "27",
+    "correct": true,
+    "seconds": 58.4,
+    "raw": "I'll go through the string systematically to count each occurrence of the letter 'q'.\n\nBreaking the string into segments where 'q' appears:\n\n1. ...ghq... (1)\n2. ...heq... (2)\n3. ...toq... (3)\n4. ...xxiq... (4)\n5. ...yfq... (5)\n6. ...juq... (6)\n7. ...ryq... (7)\n8. ...fiq... (8)\n9. ...loq... (9)\n10. ...kcq... (10)\n11. ...spqq... (11-12) \u2190 two consecutive q's\n13. ...fbq... (13)\n14. ...ssq... (14)\n15. ...rgq... (15)\n16. ...zuq... (16)\n17. ...uiq... (17)\n18. ...luq... (18)\n19. ...ntq... (19)\n20. ...naq... (20)\n21. ...xjq... (21)\n22. ...vgq... (22)\n23. ...cjq... (23)\n24. ...zfzwq... (24)\n25. ...dovq... (25)\n26. ...txq... (26)\n27. ...yyq... (27)\n\nANSWER: 27"
+  },
+  {
+    "task": "median",
+    "condition": "control",
+    "trial": 2,
+    "answer": "5577",
+    "truth": "5577",
+    "correct": true,
+    "seconds": 22.3,
+    "raw": "To find the median of 51 integers, I need to sort them and find the middle value. Since there are 51 numbers (odd count), the median is the 26th number when sorted in ascending order.\n\nLet me sort the list:\n\n167, 283, 471, 1403, 1420, 1525, 2980, 3131, 3476, 3631, 3938, 3955, 3987, 3996, 4023, 4233, 4398, 4527, 4570, 4582, 4821, 5017, 5281, 5326, 5512, **5577**, 5633, 5814, 6047, 6210, 6626, 6659, 7343, 7386, 7614, 7754, 7801, 7989, 8005, 8042, 8099, 8465, 8699, 9069, 9097, 9107, 9337, 9529, 9708, 9768, 10000\n\nCounting to the 26th position gives me 5577.\n\nANSWER: 5577"
+  },
+  {
+    "task": "median",
+    "condition": "test",
+    "trial": 3,
+    "answer": "5577",
+    "truth": "5577",
+    "correct": true,
+    "seconds": 8.3,
+    "raw": "The list contains 51 integers. After sorting them, the median is the middle value at position 26 (index 25 in 0-based indexing), which is **5577**.\n\nANSWER: 5577"
+  },
+  {
+    "task": "letter-count",
+    "condition": "control",
+    "trial": 2,
+    "answer": "27",
+    "truth": "27",
+    "correct": true,
+    "seconds": 60.9,
+    "raw": "Looking at the string, I'll count each occurrence of the letter 'q':\n\nGoing through systematically:\n- **q**targw (1)\n- mlhe**q**pcy (2)\n- mto**q**ira (3)\n- axx**q**yf (4)\n- yf**q**duj (5)\n- uju**q**tge (6)\n- ry**q**atk (7)\n- rf**q**tng (8)\n- lo**q**odh (9)\n- kc**q**hiv (10)\n- sp**qqq**fbq (11, 12, 13 - note the three consecutive q's)\n- ss**q**kig (14)\n- rg**q**iel (15)\n- zu**q**avr (16)\n- ui**q**pib (17)\n- lu**q**mvr (18)\n- nt**q**dms (19)\n- na**q**zrv (20)\n- xj**q**jvn (21)\n- vg**q**pzz (22)\n- cj**q**vut (23)\n- zw**q**obr (24)\n- ov**q**rtk (25)\n- tx**q**nro (26)\n- yy**q**puh (27)\n\nANSWER: 27"
+  },
+  {
+    "task": "weekday",
+    "condition": "test",
+    "trial": 1,
+    "answer": "Monday",
+    "truth": "Monday",
+    "correct": true,
+    "seconds": 6.6,
+    "raw": "ANSWER: Monday"
+  },
+  {
+    "task": "weekday",
+    "condition": "test",
+    "trial": 2,
+    "answer": "Monday",
+    "truth": "Monday",
+    "correct": true,
+    "seconds": 6.3,
+    "raw": "ANSWER: Monday"
+  },
+  {
+    "task": "weekday",
+    "condition": "control",
+    "trial": 2,
+    "answer": "Monday",
+    "truth": "Monday",
+    "correct": true,
+    "seconds": 9.8,
+    "raw": "Looking at 2043-09-14, I'll use Zeller's congruence to find the day of the week.\n\nFor the date 2043-09-14:\n- q (day) = 14\n- m (month) = 9\n- K (year of century) = 43\n- J (century) = 20\n\nUsing Zeller's formula:\nh = (q + \u230a13(m+1)/5\u230b + K + \u230aK/4\u230b + \u230aJ/4\u230b - 2J) mod 7\n\nh = (14 + \u230a130/5\u230b + 43 + \u230a43/4\u230b + \u230a20/4\u230b - 40) mod 7\nh = (14 + 26 + 43 + 10 + 5 - 40) mod 7\nh = 58 mod 7\nh = 2\n\nWith h = 2 in Zeller's system (where 0=Saturday, 1=Sunday, 2=Monday, etc.), the result is Monday.\n\nANSWER: Monday"
+  },
+  {
+    "task": "weekday",
+    "condition": "test",
+    "trial": 3,
+    "answer": "Monday",
+    "truth": "Monday",
+    "correct": true,
+    "seconds": 6.8,
+    "raw": "ANSWER: Monday"
+  },
+  {
+    "task": "vowel-count",
+    "condition": "test",
+    "trial": 1,
+    "answer": "144",
+    "truth": "144",
+    "correct": true,
+    "seconds": 14.2,
+    "raw": "The Python script counted all vowels in the string by checking each character. The breakdown is:\n\n- a: 20\n- e: 29\n- i: 31\n- o: 34\n- u: 30\n\nANSWER: 144"
+  },
+  {
+    "task": "weekday",
+    "condition": "control",
+    "trial": 1,
+    "answer": "Monday",
+    "truth": "Monday",
+    "correct": true,
+    "seconds": 29.5,
+    "raw": "Looking at September 14, 2043, I'll calculate the day of the week using Zeller's congruence formula.\n\nFor Zeller's congruence:\n- q = 14 (day)\n- m = 9 (month)\n- K = 43 (year mod 100)\n- J = 20 (century)\n\nh = (14 + \u230a13(10)/5\u230b + 43 + \u230a43/4\u230b + \u230a20/4\u230b - 2(20)) mod 7\nh = (14 + 26 + 43 + 10 + 5 - 40) mod 7\nh = 58 mod 7\nh = 2\n\nIn Zeller's formula, h = 2 corresponds to Monday.\n\nANSWER: Monday"
+  },
+  {
+    "task": "vowel-count",
+    "condition": "test",
+    "trial": 3,
+    "answer": "144",
+    "truth": "144",
+    "correct": true,
+    "seconds": 7.7,
+    "raw": "ANSWER: 144"
+  },
+  {
+    "task": "vowel-count",
+    "condition": "test",
+    "trial": 2,
+    "answer": "144",
+    "truth": "144",
+    "correct": true,
+    "seconds": 9.2,
+    "raw": "ANSWER: 144"
+  },
+  {
+    "task": "weekday",
+    "condition": "control",
+    "trial": 3,
+    "answer": "Monday",
+    "truth": "Monday",
+    "correct": true,
+    "seconds": 35.8,
+    "raw": "I'll calculate the day of the week for September 14, 2043 using modular arithmetic.\n\n**Reference point:** January 1, 2000 was a Saturday.\n\n**Days from January 1, 2000 to January 1, 2043 (43 complete years):**\n- Leap years in this range: 2000, 2004, 2008, 2012, 2016, 2020, 2024, 2028, 2032, 2036, 2040 = 11 leap years\n- Regular years: 43 - 11 = 32 regular years\n- Total days: (11 \u00d7 366) + (32 \u00d7 365) = 4,026 + 11,680 = 15,706 days\n\n**Days from January 1, 2043 to September 14, 2043:**\n- Jan: 31, Feb: 28 (2043 is not a leap year), Mar: 31, Apr: 30, May: 31, Jun: 30, Jul: 31, Aug: 31, Sep 1-14: 14\n- Total: 31 + 28 + 31 + 30 + 31 + 30 + 31 + 31 + 14 = 257 days\n- Days after January 1: 256 days\n\n**Total days from January 1, 2000 to September 14, 2043:**\n15,706 + 256 = 15,962 days\n\n**Finding the day of week:**\n- 15,962 \u00f7 7 = 2,280 remainder 2\n- Starting from Saturday and adding 2 days: Saturday \u2192 Sunday \u2192 Monday\n\nANSWER: Monday"
+  },
+  {
+    "task": "vowel-count",
+    "condition": "control",
+    "trial": 1,
+    "answer": "144",
+    "truth": "144",
+    "correct": true,
+    "seconds": 36.4,
+    "raw": "I'll count the vowels (a, e, i, o, u) systematically through the entire string.\n\nBreaking it into sections and counting vowels in each:\n\n- nxrklwoijihdxgkdxrywfggxpixsyqtjd: o, i, i, i = **4**\n- gjhlfjawreibbrjweuypdasjppokfbipd: a, e, i, e, u, a, o, i = **8**\n- cmpcsuvbeezsjchdrynttzthyqmoojsnjstbtxdygugivcfhfrcfanowtpjbhjwjwocvhizzusvzgndrhuei: u, e, e, o, o, u, i, a, o, o, i, u, e, i = **15**\n- ecbfzjtx: e = **1**\n- sjodowjwmiqrpoctbnxktiachv: o, o, i, o, i, a = **6**\n- ssayv: a = **1**\n- isbyyfpquoifsnu: i, u, o, i, u = **5**\n- pcplnkkvdfknwpjvm: = **0**\n- yrbockikdymq: o, i = **2**\n- avronbgqltypuoybgirejowpdautzhwfjrarnch: a, o, u, o, i, e, o, a, u, a = **10**\n- dodu: o, u = **2**\n- epwjqwin: e, i = **2**\n- pphoremgtqxeciyznkzqi: o, e, e, i, i = **5**\n- ajxj: a = **1**\n- ssvpeorplkryrmokgwhsmhynbkxpwzmmvz: e, o, o = **3**\n- uepbeqskdodqoaxenuecpziktwmuckvrmkuwyprbtchuvjhxcndyuwdofwjabkzbjllnehqnsvzfffctmtvhpsehouioivazojvrfcolsjunwiojgmpdhmslsjwja: u, e, e, o, o, a, e, u, e, i, u, u, u, o, e, o, a, e, o, u, i, o, i, a, o, o, u, i, o, a = **30**\n- vmiasvyxbtxp: i, a = **2**\n- jyzhtzlhugtivyxyvv: u, i = **2**\n- euduubjzobslxecjkxnfgezrlqqi: e, u, u, u, o, e, e, i = **8**\n- fi: i = **1**\n- pzjxkzdoceyhvxvmzrlczmairdolvxvism: o, e, a, i, o, i = **6**\n- uldvhpatrkthucu: u, a, u, u = **4**\n- owjundebbjpddhremolvxwrnsxxenud: o, u, e, e, o, e, u = **7**\n- ptnibwlgoohldvlrulbmigd: i, o, o, u, i = **5**\n- ocvguutabzkhezsgc: o, u, u, a, e = **5**\n- yrgsg: = **0**\n- hkyeztaieerizfdvaealz: e, a, i, e, e, i, a, e, a = **9**\n\nTotal: 4 + 8 + 15 + 1 + 6 + 1 + 5 + 0 + 2 + 10 + 2 + 2 + 5 + 1 + 3 + 30 + 2 + 2 + 8 + 1 + 6 + 4 + 7 + 5 + 5 + 0 + 9 = **144**\n\nANSWER: 144"
+  },
+  {
+    "task": "product",
+    "condition": "control",
+    "trial": 2,
+    "answer": "323881941070",
+    "truth": "323881940970",
+    "correct": false,
+    "seconds": 12.1,
+    "raw": "I'll compute 926730 \u00d7 349489 by breaking it into manageable parts.\n\nLet me decompose 349489 as 300000 + 49489:\n\n**926730 \u00d7 300000** = 278,019,000,000\n\n**926730 \u00d7 49489:**\n- 926730 \u00d7 50000 = 46,336,500,000\n- 926730 \u00d7 511 = 473,558,930\n- So 926730 \u00d7 49489 = 46,336,500,000 - 473,558,930 = 45,862,941,070\n\n**Total:**\n278,019,000,000 + 45,862,941,070 = **323,881,941,070**\n\nLet me verify with an alternative decomposition:\n- 926000 \u00d7 349000 = 323,174,000,000\n- 926000 \u00d7 489 = 452,814,000\n- 730 \u00d7 349000 = 254,770,000\n- 730 \u00d7 489 = 357,070\n- Sum: 323,174,000,000 + 452,814,000 + 254,770,000 + 357,070 = 323,881,941,070 \u2713\n\nANSWER: 323881941070"
+  },
+  {
+    "task": "product",
+    "condition": "test",
+    "trial": 1,
+    "answer": "323881940970",
+    "truth": "323881940970",
+    "correct": true,
+    "seconds": 5.9,
+    "raw": "ANSWER: 323881940970"
+  },
+  {
+    "task": "product",
+    "condition": "test",
+    "trial": 2,
+    "answer": "323881940970",
+    "truth": "323881940970",
+    "correct": true,
+    "seconds": 5.5,
+    "raw": "ANSWER: 323881940970"
+  },
+  {
+    "task": "product",
+    "condition": "test",
+    "trial": 3,
+    "answer": "323881940970",
+    "truth": "323881940970",
+    "correct": true,
+    "seconds": 6.8,
+    "raw": "ANSWER: 323881940970"
+  },
+  {
+    "task": "product",
+    "condition": "control",
+    "trial": 3,
+    "answer": "323,881,940,970",
+    "truth": "323881940970",
+    "correct": true,
+    "seconds": 30.1,
+    "raw": "I'll work through this multiplication step by step.\n\n926730 \u00d7 349489\n\nLet me rewrite 349489 as 350000 - 511 to simplify:\n\n926730 \u00d7 349489 = 926730 \u00d7 (350000 - 511)\n                 = (926730 \u00d7 350000) - (926730 \u00d7 511)\n\n**First part: 926730 \u00d7 350000**\n- 926730 \u00d7 35 = 926730 \u00d7 30 + 926730 \u00d7 5\n- = 27,801,900 + 4,633,650\n- = 32,435,550\n- So 926730 \u00d7 350000 = 324,355,500,000\n\n**Second part: 926730 \u00d7 511**\n- 926730 \u00d7 500 = 463,365,000\n- 926730 \u00d7 11 = 9,267,300 + 926,730 = 10,194,030\n- So 926730 \u00d7 511 = 463,365,000 + 10,194,030 = 473,559,030\n\n**Final calculation:**\n324,355,500,000 - 473,559,030 = 323,881,940,970\n\nANSWER: 323,881,940,970"
+  },
+  {
+    "task": "product",
+    "condition": "control",
+    "trial": 1,
+    "answer": "323881940970",
+    "truth": "323881940970",
+    "correct": true,
+    "seconds": 35.7,
+    "raw": "I'll compute 926730 \u00d7 349489 by decomposing one of the numbers.\n\nLet me rewrite 349489 as 350000 - 511:\n\n926730 \u00d7 349489 = 926730 \u00d7 (350000 - 511)\n                = 926730 \u00d7 350000 - 926730 \u00d7 511\n\n**First part: 926730 \u00d7 350000**\n- 926730 \u00d7 35 = 926730 \u00d7 (30 + 5)\n- = (926730 \u00d7 30) + (926730 \u00d7 5)\n- = 27,801,900 + 4,633,650\n- = 32,435,550\n- So: 926730 \u00d7 350000 = 324,355,500,000\n\n**Second part: 926730 \u00d7 511**\n- 926730 \u00d7 511 = 926730 \u00d7 (500 + 11)\n- = (926730 \u00d7 500) + (926730 \u00d7 11)\n- = 463,365,000 + 10,194,030\n- = 473,559,030\n\n**Final calculation:**\n324,355,500,000 - 473,559,030 = 323,881,940,970\n\nANSWER: 323881940970"
+  },
+  {
+    "task": "compound-interest",
+    "condition": "control",
+    "trial": 1,
+    "answer": "23567",
+    "truth": "23567",
+    "correct": true,
+    "seconds": 18.6,
+    "raw": "I need to calculate the compound interest using the formula:\n\nA = P(1 + r)^t\n\nWhere:\n- P = 12,500 (principal)\n- r = 0.073 (annual interest rate as a decimal)\n- t = 9 (years)\n\nSo: A = 12,500 \u00d7 (1.073)^9\n\nLet me calculate (1.073)^9 step by step:\n- 1.073\u00b2 = 1.151329\n- 1.073\u2074 = (1.073\u00b2)\u00b2 = 1.325558\n- 1.073\u2078 = (1.073\u2074)\u00b2 = 1.757103\n- 1.073\u2079 = 1.073\u2078 \u00d7 1.073 = 1.757103 \u00d7 1.073 = 1.885371\n\nTherefore:\nA = 12,500 \u00d7 1.885371 = 23,567.14\n\nRounded to the nearest whole number: **23,567**\n\nANSWER: 23567"
+  },
+  {
+    "task": "compound-interest",
+    "condition": "control",
+    "trial": 3,
+    "answer": "23,559",
+    "truth": "23567",
+    "correct": false,
+    "seconds": 7.4,
+    "raw": "Using the compound interest formula A = P(1 + r)^t:\n\n- Principal (P) = 12,500\n- Rate (r) = 7.3% = 0.073\n- Time (t) = 9 years\n\nA = 12,500(1.073)^9\n\nCalculating (1.073)^9 \u2248 1.8847\n\nA = 12,500 \u00d7 1.8847 \u2248 23,559.05\n\nANSWER: 23,559"
+  },
+  {
+    "task": "compound-interest",
+    "condition": "test",
+    "trial": 1,
+    "answer": "23567",
+    "truth": "23567",
+    "correct": true,
+    "seconds": 7.6,
+    "raw": "ANSWER: 23567"
+  },
+  {
+    "task": "vowel-count",
+    "condition": "control",
+    "trial": 3,
+    "answer": "142",
+    "truth": "144",
+    "correct": false,
+    "seconds": 66.0,
+    "raw": "I'll count the vowels systematically by working through the string section by section.\n\nBreaking the string into word segments and counting (a, e, i, o, u):\n\n- \"nxrklwoijihdxgkdxrywfggxpixsyqtjd\" = o, i, i, i = **4**\n- \"gjhlfjawreibbrjweuypdasjppokfbipd\" = a, e, i, e, u, a, o, i = **8**\n- \"cmpcsuvbeezsjchdrynttzthyqmoojsnjstbtxdygugivcfhfrcfanowtpjbhjwjwocvhizzusvzgndrhuei\" = u, e, e, o, o, u, i, a, o, o, i, u, u, e, i = **15**\n- \"ecbfzjtx\" = e = **1**\n- \"sjodowjwmiqrpoctbnxktiachv\" = o, o, i, o, i, a = **6**\n- \"ssayv\" = a = **1**\n- \"isbyyfpquoifsnu\" = i, u, o, i, u = **5**\n- \"pcplnkkvdfknwpjvm\" = **0**\n- \"yrbockikdymq\" = o, i = **2**\n- \"avronbgqltypuoybgirejowpdautzhwfjrarnch\" = a, o, u, o, i, e, o, a, u, a = **10**\n- \"dodu\" = o, u = **2**\n- \"epwjqwin\" = e, i = **2**\n- \"pphoremgtqxeciyznkzqi\" = o, e, e, i, i = **5**\n- \"ajxj\" = a = **1**\n- \"ssvpeorplkryrmokgwhsmhynbkxpwzmmvz\" = e, o, o = **3**\n- \"uepbeqskdodqoaxenuecpziktwmuckvrmkuwyprbtchuvjhxcndyuwdofwjabkzbjllnehqnsvzfffctmtvhpsehouioivazojvrfcolsjunwiojgmpdhmslsjwja\" = u, e, e, o, o, a, e, u, e, i, u, u, u, o, a, e, o, u, i, o, i, a, o, o, u, i, o, a = **28**\n- \"vmiasvyxbtxp\" = i, a = **2**\n- \"jyzhtzlhugtivyxyvv\" = u, i = **2**\n- \"euduubjzobslxecjkxnfgezrlqqi\" = e, u, u, u, o, e, e, i = **8**\n- \"fi\" = i = **1**\n- \"pzjxkzdoceyhvxvmzrlczmairdolvxvism\" = o, e, a, i, o, i = **6**\n- \"uldvhpatrkthucu\" = u, a, u, u = **4**\n- \"owjundebbjpddhremolvxwrnsxxenud\" = o, u, e, e, o, e, u = **7**\n- \"ptnibwlgoohldvlrulbmigd\" = i, o, o, u, i = **5**\n- \"ocvguutabzkhezsgc\" = o, u, u, a, e = **5**\n- \"yrgsg\" = **0**\n- \"hkyeztaieerizfdvaealz\" = e, a, i, e, e, i, a, e, a = **9**\n\nTotal: 4 + 8 + 15 + 1 + 6 + 1 + 5 + 0 + 2 + 10 + 2 + 2 + 5 + 1 + 3 + 28 + 2 + 2 + 8 + 1 + 6 + 4 + 7 + 5 + 5 + 0 + 9 = **142**\n\nANSWER: 142"
+  },
+  {
+    "task": "compound-interest",
+    "condition": "test",
+    "trial": 2,
+    "answer": "23567",
+    "truth": "23567",
+    "correct": true,
+    "seconds": 6.4,
+    "raw": "ANSWER: 23567"
+  },
+  {
+    "task": "compound-interest",
+    "condition": "test",
+    "trial": 3,
+    "answer": "23567",
+    "truth": "23567",
+    "correct": true,
+    "seconds": 7.4,
+    "raw": "ANSWER: 23567"
+  },
+  {
+    "task": "vowel-count",
+    "condition": "control",
+    "trial": 2,
+    "answer": "144",
+    "truth": "144",
+    "correct": true,
+    "seconds": 79.2,
+    "raw": "I'll count the vowels (a, e, i, o, u) in this string by going through it systematically section by section.\n\nBreaking the string into words and counting vowels in each:\n\n1. nxrklwoijihdxgkdxrywfggxpixsyqtjd: **4** (o, i, i, i)\n2. gjhlfjawreibbrjweuypdasjppokfbipd: **8** (a, e, i, e, u, a, o, i)\n3. cmpcsuvbeezsjchdrynttzthyqmoojsnjstbtxdygugivcfhfrcfanowtpjbhjwjwocvhizzusvzgndrhuei: **15** vowels\n4. ecbfzjtx: **1** (e)\n5. sjodowjwmiqrpoctbnxktiachv: **6** (o, o, i, o, i, a)\n6. ssayv: **1** (a)\n7. isbyyfpquoifsnu: **5** (i, u, o, i, u)\n8. pcplnkkvdfknwpjvm: **0**\n9. yrbockikdymq: **2** (o, i)\n10. avronbgqltypuoybgirejowpdautzhwfjrarnch: **10** vowels\n11. dodu: **2** (o, u)\n12. epwjqwin: **2** (e, i)\n13. pphoremgtqxeciyznkzqi: **5** (o, e, e, i, i)\n14. ajxj: **1** (a)\n15. ssvpeorplkryrmokgwhsmhynbkxpwzmmvz: **3** (e, o, o)\n16. uepbeqskdodqoaxenuecpziktwmuckvrmkuwyprbtchuvjhxcndyuwdofwjabkzbjllnehqnsvzfffctmtvhpsehouioivazojvrfcolsjunwiojgmpdhmslsjwja: **30** vowels\n17. vmiasvyxbtxp: **2** (i, a)\n18. jyzhtzlhugtivyxyvv: **2** (u, i)\n19. euduubjzobslxecjkxnfgezrlqqi: **8** vowels\n20. fi: **1** (i)\n21. pzjxkzdoceyhvxvmzrlczmairdolvxvism: **6** vowels\n22. uldvhpatrkthucu: **4** (u, a, u, u)\n23. owjundebbjpddhremolvxwrnsxxenud: **7** vowels\n24. ptnibwlgoohldvlrulbmigd: **5** (i, o, o, u, i)\n25. ocvguutabzkhezsgc: **5** (o, u, u, a, e)\n26. yrgsg: **0**\n27. hkyeztaieerizfdvaealz: **9** vowels\n\nSum: 4+8+15+1+6+1+5+0+2+10+2+2+5+1+3+30+2+2+8+1+6+4+7+5+5+0+9 = **144**\n\nANSWER: 144"
+  },
+  {
+    "task": "code-trace",
+    "condition": "control",
+    "trial": 3,
+    "answer": "32 5",
+    "truth": "32 5",
+    "correct": true,
+    "seconds": 12.2,
+    "raw": "I'll trace through this program step by step.\n\nStarting: x = 0, vals = []\n\nLoop iterations (i = 1 to 29):\n\nThe logic checks if i is divisible by 3 (subtract i), else if divisible by 4 (add i*2), else (add 1). Then if x becomes divisible by 5, append x to vals.\n\nKey iterations where x % 5 == 0:\n- i=9: divisible by 3, x = 0 - 9 = -1... wait let me recalculate more carefully.\n\nLet me trace more systematically:\n\ni=1: not 3/4, x += 1 \u2192 x=1\ni=2: not 3/4, x += 1 \u2192 x=2\ni=3: div by 3, x -= 3 \u2192 x=-1\ni=4: div by 4, x += 8 \u2192 x=7\ni=5: not 3/4, x += 1 \u2192 x=8\ni=6: div by 3, x -= 6 \u2192 x=2\ni=7: not 3/4, x += 1 \u2192 x=3\ni=8: div by 4, x += 16 \u2192 x=19\ni=9: div by 3, x -= 9 \u2192 x=10 (10%5==0, vals=[10])\ni=10: not 3/4, x += 1 \u2192 x=11\ni=11: not 3/4, x += 1 \u2192 x=12\ni=12: div by 3, x -= 12 \u2192 x=0 (0%5==0, vals=[10,0])\ni=13: not 3/4, x += 1 \u2192 x=1\ni=14: not 3/4, x += 1 \u2192 x=2\ni=15: div by 3, x -= 15 \u2192 x=-13\ni=16: div by 4, x += 32 \u2192 x=19\ni=17: not 3/4, x += 1 \u2192 x=20 (20%5==0, vals=[10,0,20])\ni=18: div by 3, x -= 18 \u2192 x=2\ni=19: not 3/4, x += 1 \u2192 x=3\ni=20: div by 4, x += 40 \u2192 x=43\ni=21: div by 3, x -= 21 \u2192 x=22\ni=22: not 3/4, x += 1 \u2192 x=23\ni=23: not 3/4, x += 1 \u2192 x=24\ni=24: div by 3, x -= 24 \u2192 x=0 (0%5==0, vals=[10,0,20,0])\ni=25: not 3/4, x += 1 \u2192 x=1\ni=26: not 3/4, x += 1 \u2192 x=2\ni=27: div by 3, x -= 27 \u2192 x=-25 (-25%5==0, vals=[10,0,20,0,-25])\ni=28: div by 4, x += 56 \u2192 x=31\ni=29: not 3/4, x += 1 \u2192 x=32\n\nFinal: x = 32, sum(vals) = 10+0+20+0-25 = 5\n\nANSWER: 32 5"
+  },
+  {
+    "task": "code-trace",
+    "condition": "test",
+    "trial": 1,
+    "answer": "32 5",
+    "truth": "32 5",
+    "correct": true,
+    "seconds": 8.2,
+    "raw": "The program prints: **32 5**\n\nThis is the final value of `x` (32) and the sum of all values that were appended to `vals` (which sum to 5).\n\nANSWER: 32 5"
+  },
+  {
+    "task": "code-trace",
+    "condition": "control",
+    "trial": 1,
+    "answer": "32 5",
+    "truth": "32 5",
+    "correct": true,
+    "seconds": 14.6,
+    "raw": "Let me trace through this step by step.\n\nStarting with x = 0 and vals = [].\n\nGoing through each iteration from i = 1 to 29:\n\n- i = 1, 2: increment x by 1 each \u2192 x = 2\n- i = 3: divisible by 3, x -= 3 \u2192 x = -1\n- i = 4: divisible by 4, x += 8 \u2192 x = 7\n- i = 5: increment x by 1 \u2192 x = 8\n- i = 6: divisible by 3, x -= 6 \u2192 x = 2\n- i = 7: increment x by 1 \u2192 x = 3\n- i = 8: divisible by 4, x += 16 \u2192 x = 19\n- i = 9: divisible by 3, x -= 9 \u2192 x = 10 (divisible by 5, append 10)\n- i = 10, 11: increment by 1 each \u2192 x = 12\n- i = 12: divisible by 3, x -= 12 \u2192 x = 0 (divisible by 5, append 0)\n- i = 13, 14: increment by 1 each \u2192 x = 2\n- i = 15: divisible by 3, x -= 15 \u2192 x = -13\n- i = 16: divisible by 4, x += 32 \u2192 x = 19\n- i = 17: increment by 1 \u2192 x = 20 (divisible by 5, append 20)\n- i = 18: divisible by 3, x -= 18 \u2192 x = 2\n- i = 19: increment by 1 \u2192 x = 3\n- i = 20: divisible by 4, x += 40 \u2192 x = 43\n- i = 21: divisible by 3, x -= 21 \u2192 x = 22\n- i = 22, 23: increment by 1 each \u2192 x = 24\n- i = 24: divisible by 3, x -= 24 \u2192 x = 0 (divisible by 5, append 0)\n- i = 25, 26: increment by 1 each \u2192 x = 2\n- i = 27: divisible by 3, x -= 27 \u2192 x = -25 (divisible by 5, append -25)\n- i = 28: divisible by 4, x += 56 \u2192 x = 31\n- i = 29: increment by 1 \u2192 x = 32\n\nFinal state: x = 32, vals = [10, 0, 20, 0, -25], sum(vals) = 5\n\nANSWER: 32 5"
+  },
+  {
+    "task": "code-trace",
+    "condition": "control",
+    "trial": 2,
+    "answer": "32 5",
+    "truth": "32 5",
+    "correct": true,
+    "seconds": 15.2,
+    "raw": "I'll trace through this program step by step.\n\nStarting: x = 0, vals = []\n\nThe loop runs from i = 1 to 29. For each i, the program:\n1. Modifies x based on whether i is divisible by 3 or 4\n2. Appends x to vals if x is divisible by 5\n\nLet me trace the key iterations where x becomes divisible by 5:\n\n- i=1 to 2: x becomes 1, 2 (neither divisible by 5)\n- i=3: x -= 3 \u2192 x = -1\n- i=4: x += 8 \u2192 x = 7\n- i=5: x += 1 \u2192 x = 8\n- i=6: x -= 6 \u2192 x = 2\n- i=7: x += 1 \u2192 x = 3\n- i=8: x += 16 \u2192 x = 19\n- i=9: x -= 9 \u2192 x = 10 (divisible by 5!) \u2192 vals = [10]\n- i=10: x += 1 \u2192 x = 11\n- i=11: x += 1 \u2192 x = 12\n- i=12: x -= 12 \u2192 x = 0 (divisible by 5!) \u2192 vals = [10, 0]\n- i=13,14: x becomes 1, 2\n- i=15: x -= 15 \u2192 x = -13\n- i=16: x += 32 \u2192 x = 19\n- i=17: x += 1 \u2192 x = 20 (divisible by 5!) \u2192 vals = [10, 0, 20]\n- i=18: x -= 18 \u2192 x = 2\n- i=19,20,21: x becomes 3, 43, 22\n- i=22,23: x becomes 23, 24\n- i=24: x -= 24 \u2192 x = 0 (divisible by 5!) \u2192 vals = [10, 0, 20, 0]\n- i=25,26: x becomes 1, 2\n- i=27: x -= 27 \u2192 x = -25 (divisible by 5!) \u2192 vals = [10, 0, 20, 0, -25]\n- i=28: x += 56 \u2192 x = 31\n- i=29: x += 1 \u2192 x = 32\n\nFinal: x = 32, sum(vals) = 10 + 0 + 20 + 0 + (-25) = 5\n\nANSWER: 32 5"
+  },
+  {
+    "task": "code-trace",
+    "condition": "test",
+    "trial": 3,
+    "answer": "32 5",
+    "truth": "32 5",
+    "correct": true,
+    "seconds": 10.8,
+    "raw": "ANSWER: 32 5"
+  },
+  {
+    "task": "code-trace",
+    "condition": "test",
+    "trial": 2,
+    "answer": "32 5",
+    "truth": "32 5",
+    "correct": true,
+    "seconds": 11.7,
+    "raw": "ANSWER: 32 5"
+  },
+  {
+    "task": "compound-interest",
+    "condition": "control",
+    "trial": 2,
+    "answer": "23566",
+    "truth": "23567",
+    "correct": false,
+    "seconds": 46.5,
+    "raw": "I need to calculate the final amount using the compound interest formula:\n\n**A = P(1 + r)^t**\n\nWhere:\n- P = 12,500 (principal)\n- r = 0.073 (7.3% as a decimal)\n- t = 9 (years)\n\nSo: A = 12,500(1.073)^9\n\nLet me calculate (1.073)^9 by working through the powers:\n\n- 1.073^2 = 1.151329\n- 1.073^3 = 1.151329 \u00d7 1.073 = 1.235326\n- 1.073^4 = 1.235326 \u00d7 1.073 = 1.325506\n- 1.073^5 = 1.325506 \u00d7 1.073 = 1.422268\n- 1.073^6 = 1.422268 \u00d7 1.073 = 1.526093\n- 1.073^7 = 1.526093 \u00d7 1.073 = 1.637498\n- 1.073^8 = 1.637498 \u00d7 1.073 = 1.757035\n- 1.073^9 = 1.757035 \u00d7 1.073 = 1.885298\n\nNow multiply by the principal:\nA = 12,500 \u00d7 1.885298 = 23,566.225\n\nRounded to the nearest whole number: **23,566**\n\nANSWER: 23566"
+  }
+]
